@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Alumnos</title>
+    <style>
+        form{
+            display: flex;
+            flex-flow: row wrap;
+            width: 60%;
+            margin: 5px auto;
+        }
+        label, input, fieldset{
+            width: 50%;
+            box-sizing: border-box;
+        }
+        legend{
+            box-sizing: border-box;
+        }
+        fieldset{            
+            margin: 0;
+        }       
+        input+fieldset {
+            width: 100%;
+        } 
+        [type=image]{
+            width: 80px;
+            height: 80px;
+        }
+        [type=range]{
+            margin: 0;
+            padding: 0;
+        }
+    </style>
+</head>
+<body>
+    <form action="resultados.php" method="get">
+        <label for="nombre">Nombre:</label>
+        <input type="text" name="nombre" id="nombre">
+        <label for="apellidop">Apellido P.:</label>
+        <input type="text" name="apellidop" id="apellidop">
+        <label></label>
+        <fieldset>
+            <legend>Idiomas que dominas:</legend>
+            <input type="checkbox" name="idioma[]" value="Español" checked>Español
+            <input type="checkbox" name="idioma[]" value="Ingles">Ingles
+            <input type="checkbox" name="idioma[]" value="Frances">Frances            
+        </fieldset>
+        <label for="">Sexo :</label>
+        <fieldset>
+            <input type="radio" name="sexo" id="sexo" value="Mujer">Mujer
+            <input type="radio" name="sexo" id="sexo" value="Hombre" checked>Hombre              
+        </fieldset>
+        <label for="">Comentarios :</label>
+        <textarea name="comentarios" id="comentarios" cols="30" rows="3"></textarea>
+
+        <label for="">Carrera :</label>
+        <select name="idcarrera" id="idcarrera">
+            <option value="0">Seleccionar Carrera</option>
+            <option value="001">Ing. en Sistemas Comp.</option>
+            <option value="002" selected>Ing. en Mecatronica</option>
+            <option value="003">Ing. Industrial</option>
+        </select>
+
+        <label for="">Preparatoria de proc.:</label>
+        <input type="text" list="prepas" name="prepa">
+        <datalist id="listaprepas" name="listaprepas">
+            <option value="CBTIS">
+            <option value="COBAC">
+            <option value="CECyTEC">
+            <option value="CONALEP">            
+        </datalist>
+        <label for=""></label>
+        <input type="button" value="ver preparatorias">
+        <!-- <button>Ver preparatorias</button> -->
+
+        <label for="">Color de piel</label>
+        <input type="color" name="color" id="color"> 
+        
+        <label for="">Fecha de Nacimiento :</label>
+        <input type="date" name="fechanac" id="fechanac">
+
+        <label for=""></label>
+        <input type="datetime-local" name="fecllenado" id="fecllenado">
+
+        <label for="">Email:</label>
+        <input type="email" name="email" id="email">
+
+        <label for="">Certificado de prepa: </label>
+        <input type="file" name="certificado" id="certificado">
+
+        
+        <label for="">ver catalogo de Alumnos</label>
+        <input type="image" src="/ejercicioplantilla/imagenes/personas/persona1.png">
+
+        <label for="">semana :</label>
+        <input type="week" name="semana" id="semana">
+
+        <label for="">Hora :</label>
+        <input type="time" name="hora" id="hora">
+
+        <label for="">Clave para tu usuario :</label>
+        <input type="password" name="clave" id="clave">
+
+        <label for="">Telefono :</label>
+        <input type="tel" name="tel">
+
+        <label for="">Pagina web :</label>
+        <input type="url" name="url" id="url">
+
+        <label for="">Nivel de ingles</label>
+        <input type="range" name="niveli" value="0" id="niveli" min="0" max="100" step="10">
+
+        <label for="">Edad :</label>
+        <input type="number" name="edad"  value="18" id="edad" min="12" max="99">
+
+        
+        <input type="submit" value="Enviar al servidor web">
+    </form>
+</body>
+</html>

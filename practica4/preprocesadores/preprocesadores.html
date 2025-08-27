@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preprocesadores</title>
+    <style>
+        aside, header, article, footer {
+            border: 2px solid black;
+            margin: 15px;
+        }
+        aside {
+            width: 20%;
+        }
+        section{
+            width: 70%;
+        }
+        body>div{
+            display: flex;
+        }
+        aside>ul>li{
+            list-style-type: none;
+            background-color: bisque;
+            border-radius: 15px;
+            padding: 0px;
+            margin: 10px auto;
+            text-align: center;
+            width: 100px;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <aside>
+            <ul>
+                <li><a href="/practica4/terminostecnicos/terminostecnicos.html">Terminos Tecnicos</a></li>
+                <li><a href="/practica4/frameworks/frameworks.html">Frameworks</a></li>
+                <li><a href="/practica4/preprocesadores/preprocesadores.html">Preprocesadores</a></li>
+                <li><a href="/practica4/dbms/dbms.html">Gestores de Base de Datos</a></li>
+            </ul>
+        </aside>
+            <section>
+                <header>
+                    <h1>Preprocesadores CSS</h1>
+                </header>
+                <article id="contenedor1">
+                    <P id="1">Los preprocesadores CSS permiten escribir código más eficiente y organizado, agregando funcionalidades como variables, anidación de estilos, 
+                        mixins y funciones, que no están disponibles en CSS puro. Facilitan la reutilización de código y el mantenimiento en proyectos grandes. </P>
+                    <ol id="2"> Preprocesadores: 
+                        <li>Sass (Syntactically Awesome Stylesheets) 
+                             <div id="pre1"></div>
+                        </li>
+                        <li>LESS (Leaner Style Sheets)
+                            <div id="pre2"></div>
+                        </li>
+                        <li>Stylus
+                            <div id="pre3"></div>
+                        </li>
+                    </ol>
+                    <ol id="3"> Frameworks CSS: 
+                        <li>Bootstrap
+                            <div id="f1"></div>
+                        </li>
+                        <li>Tailwind
+                            <div id="f2"></div>
+                        </li>
+                    </ol>
+                </article>
+                <footer>Derechos reservados</footer>
+            </section>
+        <aside>
+            <ul>
+                <li><a href="#1" >Que es un preprocesador</a></li>
+                <li><a href="#2" >Lista de preprocesadores</a></li>
+                <li><a href="#" onclick="ver('pre1.html')">SASS</a></li>
+                <li><a href="#" onclick="ver2('pre2.html')">LESS</a></li>
+                <li><a href="#" onclick="ver3('pre3.html')">Stylus</a></li>
+                <li><a href="#" onclick="ver4('f1.html')">Bootstrap</a></li>
+                <li><a href="#" onclick="ver5('f2.html')">Tailwind</a></li>
+            </ul>
+        </aside>
+    </div>
+
+
+</body>
+<script>
+    function ver(url) {
+        div1 = document.querySelector("#pre1");
+        fetch (url)
+            .then (response => response.text())
+            .then (data => {div1.innerHTML = data });
+    }
+    function ver2(url) {
+        div1 = document.querySelector("#pre2");
+        fetch (url)
+            .then (response => response.text())
+            .then (data => {div1.innerHTML = data });
+    }
+    function ver3(url) {
+        div1 = document.querySelector("#pre3");
+        fetch (url)
+            .then (response => response.text())
+            .then (data => {div1.innerHTML = data });
+    }
+    function ver4(url) {
+        div1 = document.querySelector("#f1");
+        fetch (url)
+            .then (response => response.text())
+            .then (data => {div1.innerHTML = data });
+    }
+    function ver5(url) {
+        div1 = document.querySelector("#f2");
+        fetch (url)
+            .then (response => response.text())
+            .then (data => {div1.innerHTML = data });
+    }
+</script>
+</html>

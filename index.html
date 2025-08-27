@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Osos Store</title>
+    <style>
+        header, nav, #uno, #dos, footer {
+            /* cajas */
+            /* ancho */
+            /* altura */
+            /* margen */
+            /* padding */
+            /* borde */
+            border: 2px solid black;
+            width: 80%;
+            height: auto;
+            margin: 25px auto;
+            padding: 5px;
+
+            background-color: aqua;
+            border-radius: 20px 90px;
+            box-shadow: 5px 15px 15px rgb(19, 185, 158);
+
+        }
+        section {
+            height: 600px;
+            width: 80%;
+            margin: 25px auto;
+            padding: 5px;
+        }
+        #titp {
+            
+            background-color: rgb(0, 255, 170);
+            color: blue;
+        }
+        li {
+            display:inline;
+            margin: 10px;
+        }
+        li:hover{
+            background-color: rgb(5, 87, 87);
+            color: white;
+            border-radius: 90px;
+        }
+        section > div{
+            border: 1px solid black;
+            width: 20px;
+            /* height: 100px; */
+        }
+        section {
+            display: flex;
+            /* flex-direction: row; */
+            /* flex-wrap: wrap; */
+            justify-content: center;
+            /* align-items: center; */
+        }
+        #uno{
+            width: 30%;
+            margin-right: 20px;
+        }
+        #dos{
+            width: 70%;
+        }
+
+    </style>
+</head>
+<body>
+    <!-- Layout's  Plantillas -->
+     
+    <header>
+        <div id="titp"><center>Sistema de venta en linea Osos Store</center></div>
+    </header>
+    <nav>
+        <ul>
+            <li onclick="alert('si fucniona')">Ropa</li>
+            <li>Comida</li>
+            <li>Souvenir</li>
+        </ul>
+    </nav>
+    <section>
+        <!-- Es la tienda On-Line del ITPN -->
+
+        <div id="uno">
+            <p>01</p>
+        </div>
+        <div id="dos">
+            <p>02</p>
+        </div>
+        <!-- <div>
+            <p>03</p>
+        </div>
+        <div>
+            <p>04</p>
+        </div>
+        <div>
+            <p>05</p>
+        </div>
+        <div>
+            <p>06</p>
+        </div>
+        <div>
+            <p>07</p>
+        </div>
+        <div>
+            <p>08</p>
+        </div>
+        <div>
+            <p>09</p>
+        </div>
+        <div>
+            <p>10</p>
+        </div>
+        <div>
+            <p>11</p>
+        </div>
+        <div>
+            <p>12</p>
+        </div> -->
+
+    </section>
+    <footer>
+        Derechos reservados 2020
+    </footer>
+    
+</body>
+</html>

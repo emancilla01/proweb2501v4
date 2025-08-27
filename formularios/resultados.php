@@ -1,0 +1,68 @@
+<?php
+$nombre = $_REQUEST['nombre'];
+$apellidop = $_REQUEST['apellidop'];
+$idioma = $_REQUEST['idioma'];
+$sexo = $_REQUEST['sexo'];
+$comentarios = $_REQUEST['comentarios'];
+$idcarrera = $_REQUEST['idcarrera'];
+$prepa = $_REQUEST['prepa'];
+$color = $_REQUEST['color'];
+$fechanac = $_REQUEST['fechanac'];
+$fecllenado = $_REQUEST['fecllenado'];
+$email = $_REQUEST['email'];
+$certificado = $_REQUEST['certificado'];
+$semana = $_REQUEST['semana'];
+$hora = $_REQUEST['hora'];
+$clave = $_REQUEST['clave'];
+$tel = $_REQUEST['tel'];
+$url = $_REQUEST['url'];
+$niveli = $_REQUEST['niveli'];
+$edad = $_REQUEST['edad'];
+echo "Ya recibi los datos del formulario";
+echo "<br>";
+echo "Nombre: ".$nombre;
+echo "<br>";
+echo "Apellido Paterno: ".$apellidop;
+echo "<br>";
+echo "Idiomas: ". implode(", ", $idioma);
+echo "<br>";
+echo "Sexo: ".$sexo;
+echo "<br>";
+echo "Comentarios: ".$comentarios;
+echo "<br>";
+echo "Carrera: ".$idcarrera;
+echo "<br>";
+echo "Preparatoria: ".$prepa;
+echo "<br>";
+echo "Color: ".$color;
+echo "<br>";
+echo "Fecha de Nacimiento: ".$fechanac;
+echo "<br>";
+echo "Fecha de llenado: ".$fecllenado;
+echo "<br>";
+echo "Email: ".$email;
+echo "<br>";
+echo "Certificado: ".$certificado;
+echo "<br>";
+echo "Semana: ".$semana;
+echo "<br>";
+echo "Hora: ".$hora;
+echo "<br>";
+echo "Clave: ".$clave;
+echo "<br>";
+echo "Telefono: ".$tel;
+echo "<br>";
+echo "URL: ".$url;
+echo "<br>";
+echo "Nivel de Ingles: ".$niveli;
+echo "<br>";
+echo "Edad: ".$edad;
+echo "<br>";
+
+echo "<hr>";
+echo print_r ($_REQUEST);
+echo "<hr>";
+$idioma = $_REQUEST["idioma"];
+echo "Los idiomas son: ".$idioma[0]. " ".$idioma[1]
+// aqui se almacenara la informacion en la base de datos
+?>

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practica4</title>
+    <style>
+        aside, header, article, footer {
+            border: 2px solid black;
+            margin: 15px;
+        }
+        aside {
+            width: 20%;
+        }
+        section{
+            width: 70%;
+        }
+        body>div{
+            display: flex;
+        }
+        aside>ul>li{
+            list-style-type: none;
+            background-color: bisque;
+            border-radius: 15px;
+            padding: 0px;
+            margin: 10px auto;
+            text-align: center;
+            width: 100px;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <aside>
+            <ul>
+                <li><a href="/practica4/terminostecnicos/terminostecnicos.html">Terminos Tecnicos</a></li>
+                <li><a href="/practica4/frameworks/frameworks.html">Frameworks</a></li>
+                <li><a href="/practica4/preprocesadores/preprocesadores.html">Preprocesadores</a></li>
+                <li><a href="/practica4/dbms/dbms.html">Gestores de Base de Datos</a></li>
+            </ul>
+        </aside>
+            <section>
+                <header>
+                    <h1>Gestores de Base de Datos</h1>
+                </header>
+                <article>
+                    <p>Un gestor de base de datos (DBMS, Database Management System) es un software diseñado para administrar bases de datos de manera eficiente, permitiendo la 
+                        creación, manipulación y control de los datos almacenados. Su objetivo principal es garantizar la organización, seguridad, integridad y disponibilidad de 
+                        la información para los usuarios y aplicaciones que la necesiten. Entre sus funciones más importantes están la gestión del almacenamiento de datos, la 
+                        ejecución de consultas para recuperar información, la administración de permisos de acceso y la optimización del rendimiento en el manejo de grandes volúmenes
+                        de datos. Los gestores de bases de datos se pueden clasificar en varias categorías según su modelo de datos. Los más comunes son los relacionales, que 
+                        organizan la información en tablas con filas y columnas, permitiendo relaciones entre ellas a través de claves primarias y foráneas. Estos utilizan 
+                        SQL (Structured Query Language) como lenguaje estándar para la manipulación de datos. Ejemplos de estos gestores incluyen MySQL, PostgreSQL, Oracle Database 
+                        y Microsoft SQL Server. Por otro lado, existen los gestores de bases de datos NoSQL, que están diseñados para manejar grandes volúmenes de datos de manera 
+                        más flexible y escalable. En esta categoría se encuentran bases de datos orientadas a documentos (MongoDB), bases de datos clave-valor (Redis), bases de 
+                        datos en grafo (Neo4j) y bases de datos de columnas anchas (Cassandra). Otros modelos incluyen las bases de datos jerárquicas y las bases de datos en red, 
+                        aunque su uso es menos frecuente en comparación con los sistemas relacionales y NoSQL. Los gestores de bases de datos modernos incorporan características 
+                        avanzadas como replicación, alta disponibilidad, indexación optimizada y soporte para procesamiento distribuido, lo que los hace indispensables en el 
+                        desarrollo de aplicaciones y en la administración de grandes volúmenes de información.</p>
+                    <ol>
+                        <li>MySQL: Sistema de gestión de bases de datos relacional (RDBMS), de código abierto, ampliamente utilizado en aplicaciones web. Soporta SQL y ofrece 
+                            alta escalabilidad. 
+                            <div id="bd1"></div>
+                        </li>
+                        <li>PostgreSQL: RDBMS de código abierto con soporte para estructuras avanzadas como JSON y XML, transacciones ACID y extensibilidad mediante funciones 
+                            personalizadas. 
+                            <div id="bd2"></div>
+                        </li>
+                        <li>Microsoft SQL Server: Sistema propietario de Microsoft con integración nativa en entornos Windows, alta seguridad y herramientas para análisis de datos. 
+                            <div id="bd3"></div>
+                        </li>
+                        <li>Oracle Database: Base de datos empresarial con alta disponibilidad, escalabilidad y soporte para grandes volúmenes de datos. Incluye características 
+                            avanzadas de seguridad y administración.  
+                            <div id="bd4"></div>
+                        </li>
+                        <li>MongoDB: Base de datos NoSQL orientada a documentos, altamente escalable, ideal para aplicaciones que manejan grandes volúmenes de datos en formato JSON. 
+                            <div id="bd5"></div>
+                        </li>
+                    </ol>
+                </article>
+                <footer>Derechos reservados</footer>
+            </section>
+        <aside>
+            <ul>
+                <li><a href="#bd1" onclick="ver('db1.html')">MySQL</a></li>
+                <li><a href="#bd2" onclick="ver2('db2.html')">PostgreSQL</a></li>
+                <li><a href="#bd3" onclick="ver3('db3.html')">Microsoft SQL Server</a></li>
+                <li><a href="#bd4" onclick="ver4('db4.html')">Oracle Database</a></li>
+                <li><a href="#bd5" onclick="ver5('db5.html')">MongoDB</a></li>
+                
+            </ul>
+        </aside>
+    </div>
+
+
+</body>
+<script>
+    function ver(url) {
+        div1 = document.querySelector("#bd1");
+        fetch (url)
+            .then (response => response.text())
+            .then (data => {div1.innerHTML = data });
+    }
+    function ver2(url) {
+        div1 = document.querySelector("#bd2");
+        fetch (url)
+            .then (response => response.text())
+            .then (data => {div1.innerHTML = data });
+    }
+    function ver3(url) {
+        div1 = document.querySelector("#bd3");
+        fetch (url)
+            .then (response => response.text())
+            .then (data => {div1.innerHTML = data });
+    }
+    function ver4(url) {
+        div1 = document.querySelector("#bd4");
+        fetch (url)
+            .then (response => response.text())
+            .then (data => {div1.innerHTML = data });
+    }
+    function ver5(url) {
+        div1 = document.querySelector("#bd5");
+        fetch (url)
+            .then (response => response.text())
+            .then (data => {div1.innerHTML = data });
+    }
+</script>
+</html>

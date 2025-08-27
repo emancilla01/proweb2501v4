@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plantilla 4</title>
+    <style>
+        aside, header, nav, article, footer {
+            border: 2px solid black;
+            margin: 15px;
+        }
+        aside {
+            width: 20%;
+            
+        }
+        section{
+            width: 70%;
+        }
+        body>div {
+            display: flex;
+        }
+        nav > ul >li {
+            display: inline;
+        }
+        footer>ul>li{
+            display: inline;
+        }
+        article  {
+            height: 600px;
+        }
+        ul{
+            margin: 0px;
+            padding: 0px;
+            text-align: center;
+        }
+        li {
+            list-style-type: none;
+            background-color: bisque;
+            border-radius: 15px;
+            padding: 0px;
+            margin: 10px auto;
+            text-align: center;
+            width: 100px;   
+            
+    
+        }
+        li:hover{
+            background-color: aquamarine;
+        }
+        a {
+            color: black;
+            text-decoration: none;
+        }
+        img{
+            width: 100px;
+            height: 100px;
+            margin: 5px;
+            border-radius: 10px 30px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>NOMBRE DEL SISTEMA O WEB APP</h1>
+    </header>
+    <div>
+        <aside>
+            <ul>
+                <li><a href="#">subopcion1</a></li>
+                <li><a href="#">subopcion2</a></li>
+                <li><a href="#">subopcion3</a></li>
+                <li><a href="#">subopcion4</a></li>
+                <li><a href="#">subopcion5</a></li>
+                <li><a href="#">subopcion6</a></li>
+                <li><a href="#">subopcion7</a></li>
+                <li><a href="#">subopcion8</a></li>
+                <li><a href="#">subopcion9</a></li>
+            </ul>
+        </aside>
+        <section>
+            
+            <div id="contenedor1">
+            <!-- <nav>
+                <ul>
+                    <li>subopcion 1</li>
+                    <li>subopcion 2</li>
+                    <li>subopcion 3</li>
+                    <li>subopcion 4</li>
+                </ul>
+            </nav> -->
+            
+            <article>
+                <p>Bienvenidos a la galeria de fotos.</p>
+            </article>
+            </div>
+            
+            
+        </section>
+        <aside>
+            <ul>
+                <li><a href="#">subsubopcion1</a></li>
+                <li><a href="#">subsubopcion2</a></li>
+                <li><a href="#">subsubopcion3</a></li>
+                <li><a href="#">subsubopcion4</a></li>
+                <li><a href="#">subsubopcion5</a></li>
+                <li><a href="#">subsubopcion6</a></li>
+                <li><a href="#">subsubopcion7</a></li>
+                <li><a href="#">subsubopcion8</a></li>
+                <li><a href="#">subsubopcion9</a></li>
+            </ul>
+        </aside>
+    </div>
+    <footer>
+        <ul>
+            <li><a href="#" onclick="ver('personas.html')">Personas</a></li>
+            <li><a href="#" onclick="ver('autos.html')">Autos</a></li>
+            <li><a href="#" onclick="ver('animales.html')">Animales</a></li>
+            <li><a href="#" onclick="ver('equipocomputo.html')">Equipo Computo</a></li>
+            <li><a href="#">opcion 5</a></li>
+            <li><a href="#">opcion 6</a></li>
+            <li><a href="#">opcion 7</a></li>
+            <li><a href="#">opcion 8</a></li>
+            <li><a href="#pie">Ir abajo</a></li>
+        </ul>
+    </footer>
+    <footer>
+        <h5>Derechos reservados.</h5>
+    </footer>
+</body>
+<script>
+    function ver(url) {
+        div1 = document.querySelector("#contenedor1");
+        fetch (url)
+            .then (response => response.text())
+            .then (data => {div1.innerHTML = data });
+    }
+</script>
+</html>
